@@ -20,7 +20,7 @@ NAMED_KEYS.update({"`": 0xC0, "~": 0xC0, "-": 0xBD, "=": 0xBB, "[": 0xDB, "]": 0
                    "'": 0xDE, ",": 0xBC, ".": 0xBE, "/": 0xBF, "space": 0x20})
 
 DEFAULT_KEYS = {"show": "Ctrl+`"}
-LINUX_NOTE = ("On PR7-OS Ctrl+` is a Plasma shortcut (System Settings > Keyboard > Shortcuts > PR7-CB Clipboard). "
+LINUX_NOTE = ("On PR7-OS Ctrl+` and Meta+V are Plasma shortcuts (PR7-SS > Shortcuts > PR7-CB Clipboard). "
               "Wayland doesn't let one program type into another: choose a clip, then press Ctrl+V.")
 
 
